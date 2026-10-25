@@ -9,7 +9,7 @@
 この拡張機能はAIを使用して作成しております。</br>
 
 <h2>導入方法</h2>
-現在導入方法は2種類あります。</br>
+現在導入方法は3種類あります。</br>
 <h3>①Chromeウェブストアからブラウザに追加する。</h3>
 下記のリンクからChromeウェブストアに飛び、「Chromeに追加」ボタンを押してください。</br>
 Chromeでなくても、Chromiumベースのブラウザ(Microsoft EdgeやVivaldi等)なら使用可能なはずです。(未検証。情報求む)</br>
@@ -23,7 +23,9 @@ https://chromewebstore.google.com/detail/okieopfkmddkjnpllcikapficnagpkal</br>
 
 <h3>③Firefoxで使う。</h3>
 Firefox 140以降に対応しています。</br>
-Firefoxアドオンサイトで公開されるまでは、以下の手順で一時的に読み込んで試せます。(Firefoxを再起動すると外れます)</br>
+以下のリンクからインストールできます。Android版Firefoxでも利用可能です。
+https://addons.mozilla.org/ja/firefox/addon/%E5%8D%8A%E8%87%AA%E5%8B%95%E5%BF%8D%E6%B3%95%E6%A6%82%E8%A6%81%E5%9F%8B%E3%82%81%E7%AB%8B%E3%81%A6%E6%A9%9F/</br>
+また、以下の手順でも試せます。(Firefoxを再起動すると外れます)</br>
 まず、ソースコードをダウンロードして解凍してください。</br>
 次に、アドレスバーに「about:debugging#/runtime/this-firefox」と入力して開き、「一時的なアドオンを読み込む」を押して、解凍したフォルダ内の「manifest.json」を選択してください。</br>
 Firefoxでは拡張機能ごとにサイトへのアクセス許可を外せます。動かない場合は、拡張機能の管理画面で「character-sheets.appspot.com」へのアクセスが許可されているか確認してください。</br>
