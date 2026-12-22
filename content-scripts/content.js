@@ -1085,6 +1085,25 @@
                       ErrMsg +
                       "特定の特技分野に特技がありません。体術分野、もしくは戦術分野から特技を修得してください。";
                   }
+                }else if(KaiRyuha == "白雲流"){
+                  if (
+                    (document.querySelectorAll(
+                      `.input.skillcol.selected.selected > [id^="skills.row"][id$=".name1"]`
+                    ).length <1)||
+                    (document.querySelectorAll(
+                      `.input.skillcol.selected.selected > [id^="skills.row"][id$=".name2"]`
+                    ).length <
+                    1)||
+                    (document.querySelectorAll(
+                      `.input.skillcol.selected.selected > [id^="skills.row"][id$=".name5"]`
+                    ).length <
+                    1)
+                  ) {
+                    GabaFlag = true;
+                    ErrMsg =
+                      ErrMsg +
+                      "特定の特技分野に特技がありません。体術分野、忍術分野、妖術分野から一つずつ以上特技を修得してください。";
+                  }
                 }
                 break;
             }
